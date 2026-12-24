@@ -1,0 +1,16 @@
+{
+  "name": "vocab-wrist-sync",
+  "version": "1.0.1",
+  "private": true,
+  "type": "commonjs",
+  "description": "RemNote flashcard synchronization plugin",
+  "scripts": {
+    "check": "tsc --noEmit --skipLibCheck --target es2022 --moduleResolution bundler --module esnext remnote/index.ts",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File build.ps1"
+  },
+  "devDependencies": {
+    "@remnote/plugin-sdk": "0.0.46",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

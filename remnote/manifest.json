@@ -1,0 +1,14 @@
+{
+  "id": "vocab-wrist-sync",
+  "name": "Vocab Wrist",
+  "author": "Vocab Wrist",
+  "description": "Private automatic synchronization of English TOEIC Study4 flashcards to your Telegram vocabulary bot.",
+  "version": { "major": 1, "minor": 0, "patch": 1 },
+  "manifestVersion": 1,
+  "requestNative": false,
+  "requiredScopes": [{ "type": "DescendantsOfId", "remId": "DevLzQ23x57jSnnZh", "level": "Read" }],
+  "repoUrl": "https://github.com/dnphuc04/vocab-wrist-telegram",
+  "projectUrl": "https://t.me/phuc_vocab_wrist_bot",
+  "enableOnMobile": false,
+  "unlisted": true
+}
